@@ -1,0 +1,6 @@
+{
+  "name": "@mifanwy/paymongo", "version": "0.1.0", "type": "module", "license": "MIT",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p ." },
+  "dependencies": { "@mifanwy/framework": "workspace:*", "@mifanwy/commerce": "workspace:*" }
+}

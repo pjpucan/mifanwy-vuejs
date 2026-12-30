@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "@fontsource-variable/instrument-sans";
+@import "@fontsource-variable/nunito";
+@import "@fontsource-variable/source-serif-4";
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-button: var(--button);
+  --color-on-button: var(--on-button);
+  --color-tint: color-mix(in srgb, var(--ink) 5%, var(--paper));
+  --color-line: color-mix(in srgb, var(--ink) 16%, var(--paper));
+  --color-soft: color-mix(in srgb, var(--ink) 68%, var(--paper));
+  --radius-theme: var(--corner);
+}
+html { scroll-behavior: smooth; }
+body { @apply antialiased; }
+h1, h2, h3 { text-wrap: balance; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 md:px-8; }
+  .btn { @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-theme border border-transparent bg-button px-6 py-2.5 font-semibold text-on-button hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-quiet { @apply border-current bg-transparent text-inherit; }
+  .on-accent .btn:not(.btn-quiet) { background: var(--band-button); color: var(--on-band-button); }
+  .field { @apply min-h-12 w-full rounded-theme border border-line bg-paper px-3.5 py-2 text-ink; }
+}

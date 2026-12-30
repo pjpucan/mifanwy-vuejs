@@ -1,0 +1,6 @@
+{
+  "name": "@mifanwy/warehouse", "version": "0.1.0", "type": "module", "license": "MIT",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p .", "migrations": "drizzle-kit generate" },
+  "dependencies": { "@mifanwy/framework": "workspace:*", "@mifanwy/commerce": "workspace:*", "drizzle-orm": "0.45.4", "fastify": "^5.12.10", "zod": "^4.6.7" }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "@mifanwy/invoices", "version": "0.1.0", "type": "module", "license": "MIT",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p .", "migrations": "drizzle-kit generate" },
+  "dependencies": { "@mifanwy/client": "workspace:*", "@mifanwy/framework": "workspace:*", "@mifanwy/commerce": "workspace:*", "fastify": "^5.12.10", "drizzle-orm": "0.45.4", "zod": "^4.6.7" }
+}
